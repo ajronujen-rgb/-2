@@ -1,0 +1,6 @@
+{
+  "name": "СистемБит",
+  "description": "Комплексный бэк-офис для растущего бизнеса: ИТ-инфраструктура, бухгалтерский учет и онлайн-кассы по стандартам.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
